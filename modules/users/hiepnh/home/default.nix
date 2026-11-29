@@ -10,7 +10,6 @@
       self.homeModules.userHiepnhXdg
       self.homeModules.userHiepnhTheme
       self.homeModules.hmSyncthing
-      self.homeModules.hmKeywave
       self.homeModules.userHiepnhJava
     ];
 

@@ -103,10 +103,10 @@
   "keywave": {
     "type": "git",
     "url": "ssh://git@github.com/justanoobcoder/keywave",
-    "ref": "cachix",
-    "rev": "7c78df874f9027b689ceaed81b4d0b8750385d75",
-    "narHash": "sha256-647FZvCvK04kXa6aURRA569368KXgbQNnsALuOxi2z0=",
-    "lastModified": 1794899442
+    "ref": "refs/heads/cachix",
+    "rev": "3ba30d76a60e5894497837c0180e1dbf915e44f7",
+    "narHash": "sha256-Q76+CbOa6v3SeRxnsTa90AvY0I39Copm2UPiRnZtRPE=",
+    "lastModified": 1795955172
   },
   "luciole": {
     "type": "github",

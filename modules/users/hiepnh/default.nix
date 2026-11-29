@@ -7,11 +7,11 @@
       users.users.hiepnh = {
         isNormalUser = true;
         shell = pkgs.fish;
+        # Not input: it lets every program read every key; keywave's service gets it alone. Not
+        # audio: PipeWire does not need it, and it lets programs open sound cards directly.
         extraGroups = [
           "wheel"
-          "input"
           "power"
-          "audio"
           "video"
           "networkmanager"
           "uinput"

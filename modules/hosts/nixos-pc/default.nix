@@ -27,6 +27,7 @@
       self.nixosModules.bundleDesktop
 
       self.nixosModules.unda
+      self.nixosModules.keywave
       self.nixosModules.umbriel
       self.nixosModules.zoxide
       self.nixosModules.battery
