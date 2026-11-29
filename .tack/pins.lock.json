@@ -184,9 +184,9 @@
     "type": "git",
     "url": "file:///home/hiepnh/Projects/unda",
     "ref": "HEAD",
-    "rev": "79415f8be99b1c0ba470ba331dee2572164d1fe0",
-    "narHash": "sha256-ANVnbv4Q3ohRXl52fbhCbyhjrJrd/mZh4bqjTAWcnMo=",
-    "lastModified": 1795609449
+    "rev": "1f3cef89e2b65c59f24f9da0faf2c0e8ac3f35fa",
+    "narHash": "sha256-uW03jyku8wQdIEW8NfVcYgEHRjc1J4HSMjWaMLSZ8aE=",
+    "lastModified": 1795959632
   },
   "zalo-for-linux": {
     "type": "github",
