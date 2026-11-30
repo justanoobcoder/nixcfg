@@ -87,17 +87,17 @@
     "type": "git",
     "url": "file:///home/hiepnh/Projects/jon",
     "ref": "HEAD",
-    "rev": "eb3f2944f62451503a891de391185870082932d9",
-    "narHash": "sha256-zSP4naZ1CDqRby18MrgmgeK25X3H6kjU2K/ydg0kTnw=",
-    "lastModified": 1795790707
+    "rev": "b18d0cd28bf351f8dd1c91438f5ec319a05b866c",
+    "narHash": "sha256-QM7mApH8FqT60kRSUU0L0jy5oEonkfYDgREvmeoIsYY=",
+    "lastModified": 1795912445
   },
   "jotty": {
     "type": "github",
     "owner": "justanoobcoder",
     "repo": "jotty",
-    "rev": "ce1d0797220f8bd29df149cf6450d47608749a6f",
-    "narHash": "sha256-BT8fGYAj7Uhavk9sPm1a8WnrCQCvSgl6MLBV/jVWtfc=",
-    "lastModified": 1795847865,
+    "rev": "25a8ef6b460495661d4974aad57ed7c4f371ded5",
+    "narHash": "sha256-VJkM0QdICmumH+v2TMScNA/1S86wOGA4M8Qq54tl4KY=",
+    "lastModified": 1795931938,
     "public": true
   },
   "keywave": {
@@ -112,45 +112,45 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "ca7b7b540a53e2ddc768cae20f4c59efd133d43e",
-    "narHash": "sha256-4bY5a3LxD1Vn54Bcdon6CQKN37qjbKx823iIHfPykJA=",
-    "lastModified": 1795849470,
+    "rev": "27d64dc1a54dba8854e60cbd6b96655d193828f5",
+    "narHash": "sha256-HzjQNEitflB9I1R2IQQBQx9NElItT3J2yCdVuOlVbPg=",
+    "lastModified": 1796001553,
     "public": true
   },
   "nix-cachyos-kernel": {
     "type": "github",
     "owner": "xddxdd",
     "repo": "nix-cachyos-kernel",
-    "rev": "a7007e69122c80d09252224b19cc5ad466627217",
-    "narHash": "sha256-Vp8DehfkzNRa+zOL7qU5y+M8FpTdS/k60br1vggwf24=",
-    "lastModified": 1795826707,
+    "rev": "dedfae9f61481793ba3c9bdee5bedcf5ca40402f",
+    "narHash": "sha256-Ba7RuETHu0lGb29CDkVfl48AgOmc1T4XukyYZhsM63Q=",
+    "lastModified": 1795994508,
     "public": true
   },
   "nix-craftapps": {
     "type": "github",
     "owner": "olafkfreund",
     "repo": "nix-craftapps",
-    "rev": "fd52bfbcd592ca8b03c95631d9736a3b16b2c257",
-    "narHash": "sha256-sdEpXJRvZ9sKT9rZtMWCXUOMlJi7aYfIDVt5MFoAq7U=",
-    "lastModified": 1795705861,
+    "rev": "676c941430f80925e579d7d0ec191eaa09f534ac",
+    "narHash": "sha256-iJOfkKybvhuiXnaEZpD8TSVyQX5dBbQHZKBipYDWUJs=",
+    "lastModified": 1795929751,
     "public": true
   },
   "nixpkgs": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-    "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
-    "lastModified": 1795234589,
+    "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+    "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+    "lastModified": 1795911899,
     "public": true
   },
   "noctalia": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "17e51bdbcd13da9f57858fbb30f19b7d723e629c",
-    "narHash": "sha256-gSj0GrlTj2QNsTZwH19wKqX8LSwOwZGz9jfSD+LyU14=",
-    "lastModified": 1795797641,
+    "rev": "9821cc37407a6e74579c0dd99533aa8d6d11740e",
+    "narHash": "sha256-Bb+EZ9HMzHTEmd7mb4LV4eZN0W0M9P5VBEleWpB6iws=",
+    "lastModified": 1796001216,
     "public": true
   },
   "noobvim": {
@@ -166,18 +166,18 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "673997981720feebb3870645932b6cfe6657db9f",
-    "narHash": "sha256-iRVnAKvQh5vC76QppovlxTklJf98EA+GYEY91loasy4=",
-    "lastModified": 1795748364,
+    "rev": "056d382c19034d8f17035036da280d33b684319a",
+    "narHash": "sha256-/vlKLlNee7ZIw95mWvyNkEI7vtgykACFGlujcIGhn6o=",
+    "lastModified": 1795937355,
     "public": true
   },
   "umbriel": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "9300aa9d844087253e18c41ccbd883fc3d6ae61f",
-    "narHash": "sha256-35Dqm37Coxbgb0PITsLJGqC8R2eyuG7Lmvp0LujeCvo=",
-    "lastModified": 1795828019,
+    "rev": "2ccaa789a1fd62aef38cc3e3785ed842f76418bb",
+    "narHash": "sha256-+ZGUWjnCMqimAJcXezB/dxTxV7MHGOOpRzkpRQVD+VU=",
+    "lastModified": 1796003807,
     "public": true
   },
   "unda": {
@@ -192,9 +192,9 @@
     "type": "github",
     "owner": "VN-Linux-Family",
     "repo": "zalo-for-linux",
-    "rev": "6ad941df806a39abe88ad9053e21dbff03175cc9",
-    "narHash": "sha256-mKAX2upJjKWkmlBfS2KJVoiErGsBgMaclsI7jGrPR34=",
-    "lastModified": 1795753655,
+    "rev": "3ce22c79033f61a95835ca0acd94b18a8e6e5fe3",
+    "narHash": "sha256-jKvYdTe3ojT4aByi6ekessY0fSLHVVn15K3z785ynGY=",
+    "lastModified": 1796014457,
     "public": true
   }
 }
