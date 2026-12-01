@@ -1,4 +1,4 @@
-{ inputs, self, ... }:
+{ inputs, ... }:
 {
   flake.nixosModules.vietnameseInputMethod =
     {
@@ -52,7 +52,7 @@
             type = "fcitx5";
             fcitx5 = {
               addons = [
-                self.packages.${pkgs.stdenv.hostPlatform.system}.fcitx5-areca
+                inputs.jnix.packages.${pkgs.stdenv.hostPlatform.system}.fcitx5-areca
                 inputs.fcitx5-jot.packages.${pkgs.stdenv.hostPlatform.system}.default
               ];
               waylandFrontend = true;

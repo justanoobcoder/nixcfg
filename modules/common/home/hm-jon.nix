@@ -1,4 +1,4 @@
-{ inputs, self, ... }:
+{ inputs, ... }:
 {
   flake.homeModules.hmJon =
     { pkgs, ... }:
@@ -15,7 +15,7 @@
           # Rust: rust-analyzer takes cargo, clippy and rustfmt from the project's devShell.
           rust-analyzer
           # C and C++: clice lints with clang-tidy and formats with clang-format on its own.
-          self.packages.${pkgs.stdenv.hostPlatform.system}.clice
+          inputs.jnix.packages.${pkgs.stdenv.hostPlatform.system}.clice
         ];
       };
     };

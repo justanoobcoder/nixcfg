@@ -113,8 +113,11 @@ url = "github:olafkfreund/nix-craftapps"
 [inputs.nix-craftapps.follows]
 nixpkgs = "nixpkgs"
 
+# The system's nixpkgs is jnix's: fcitx5-areca, a plugin loaded into the system's fcitx5, must
+# be built against the same fcitx5, and jnix's packages only hit the cache from its nixpkgs.
+# nixpkgs moves when jnix's daily CI publishes a new cachix commit (`tack update jnix`).
 [inputs.nixpkgs]
-url = "github:NixOS/nixpkgs/nixos-unstable"
+follows = "jnix/nixpkgs"
 
 [inputs.noctalia]
 url = "github:noctalia-dev/noctalia/cachix"
@@ -150,3 +153,7 @@ url = "github:noctalia-dev/luciole/cachix"
 # Remove with the ladybird block in modules/hosts/nixos-pc/features/packages.nix.
 [inputs.nixpkgs-ladybird]
 url = "github:NixOS/nixpkgs?rev=9387eb8ecf703a6178d59a6c379b2c8e93efe238"
+
+# Third-party packages (mailcraft, fcitx5-areca, clice), built daily into justanoobcoder.cachix.org.
+[inputs.jnix]
+url = "github:justanoobcoder/jnix/cachix"

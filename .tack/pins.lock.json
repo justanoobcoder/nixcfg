@@ -7,13 +7,13 @@
     "helium": "github:oxcl/nix-flake-helium-browser",
     "home-manager": "github:nix-community/home-manager",
     "import-tree": "github:vic/import-tree",
+    "jnix": "github:justanoobcoder/jnix/cachix",
     "jon": "git+file:///home/hiepnh/Projects/jon",
     "jotty": "github:justanoobcoder/jotty/cachix",
     "keywave": "git+ssh://git@github.com/justanoobcoder/keywave?ref=cachix",
     "luciole": "github:noctalia-dev/luciole/cachix",
     "nix-cachyos-kernel": "github:xddxdd/nix-cachyos-kernel/release",
     "nix-craftapps": "github:olafkfreund/nix-craftapps",
-    "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
     "nixpkgs-ladybird": "github:NixOS/nixpkgs?rev=9387eb8ecf703a6178d59a6c379b2c8e93efe238",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
     "noobvim": "github:justanoobcoder/noobvim/dev",
@@ -84,6 +84,15 @@
     "lastModified": 1788467110,
     "public": true
   },
+  "jnix": {
+    "type": "github",
+    "owner": "justanoobcoder",
+    "repo": "jnix",
+    "rev": "92b9b12ab9d27ddade8e9b3c59a805092027780e",
+    "narHash": "sha256-s7ISvl9mXRaGIoNF5u4aWGt47mBD+l1KR028xmQrhh0=",
+    "lastModified": 1796119126,
+    "public": true
+  },
   "jon": {
     "type": "git",
     "url": "file:///home/hiepnh/Projects/jon",
@@ -134,15 +143,6 @@
     "rev": "676c941430f80925e579d7d0ec191eaa09f534ac",
     "narHash": "sha256-iJOfkKybvhuiXnaEZpD8TSVyQX5dBbQHZKBipYDWUJs=",
     "lastModified": 1795929751,
-    "public": true
-  },
-  "nixpkgs": {
-    "type": "github",
-    "owner": "NixOS",
-    "repo": "nixpkgs",
-    "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-    "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
-    "lastModified": 1795911899,
     "public": true
   },
   "nixpkgs-ladybird": {
