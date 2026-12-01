@@ -14,6 +14,7 @@
     "nix-cachyos-kernel": "github:xddxdd/nix-cachyos-kernel/release",
     "nix-craftapps": "github:olafkfreund/nix-craftapps",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
+    "nixpkgs-ladybird": "github:NixOS/nixpkgs?rev=9387eb8ecf703a6178d59a6c379b2c8e93efe238",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
     "noobvim": "github:justanoobcoder/noobvim/dev",
     "tack": "github:manic-systems/tack",
@@ -142,6 +143,15 @@
     "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
     "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
     "lastModified": 1795911899,
+    "public": true
+  },
+  "nixpkgs-ladybird": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "9387eb8ecf703a6178d59a6c379b2c8e93efe238",
+    "narHash": "sha256-kQ+6hfH+8ftK1OXuJGRV5QgKOV0wRkprv5zSn4fdzb4=",
+    "lastModified": 1796039372,
     "public": true
   },
   "noctalia": {
