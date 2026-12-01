@@ -64,7 +64,7 @@
           enable = true;
           defaultApplications =
             let
-              browsers = [ "helium.desktop" ];
+              browsers = [ "org.ladybird.Ladybird.desktop" ];
               videoPlayers = [
                 "mpv.desktop"
                 "umpv.desktop"
