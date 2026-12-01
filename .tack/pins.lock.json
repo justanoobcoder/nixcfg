@@ -104,9 +104,9 @@
     "type": "git",
     "url": "ssh://git@github.com/justanoobcoder/keywave",
     "ref": "refs/heads/cachix",
-    "rev": "3ba30d76a60e5894497837c0180e1dbf915e44f7",
-    "narHash": "sha256-Q76+CbOa6v3SeRxnsTa90AvY0I39Copm2UPiRnZtRPE=",
-    "lastModified": 1795955172
+    "rev": "2471aa6939641a0786bdd1dcfc4f3d83d5094426",
+    "narHash": "sha256-Ne9kwbvAoOcahjld/bX6rdgVvqdNhTFF3dbaJh1EA1c=",
+    "lastModified": 1796110047
   },
   "luciole": {
     "type": "github",
@@ -148,9 +148,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "feeb7afb3dd68bcfa224ce95afd282e95df76315",
-    "narHash": "sha256-6V72cnqrLZvzazG3Ibmz+n9pIcgyEnOWk86aQOW3oFw=",
-    "lastModified": 1796089682,
+    "rev": "6246c873ccb8d6cac6612e81d453d08f68ad6614",
+    "narHash": "sha256-gz6mKcV0TF0PEBp3/vbTybXD/QF3YA2DDcM+1LuG64I=",
+    "lastModified": 1796096947,
     "public": true
   },
   "noobvim": {
@@ -175,9 +175,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "a5acdbc91027b209d11acdf87d8b7a9d3f09fe46",
-    "narHash": "sha256-OjB6SgyITi9NnU049bPaCGGWst7CdP2ySl6sWhajK8k=",
-    "lastModified": 1796048719,
+    "rev": "b8f4704550a93cf4a2dd69bc019c9ff0e7c3485d",
+    "narHash": "sha256-EwO8qK3al2wSNLcZancA5UIS2ZsCSV0WmlIAjgcac0I=",
+    "lastModified": 1796097741,
     "public": true
   },
   "unda": {
@@ -192,9 +192,9 @@
     "type": "github",
     "owner": "VN-Linux-Family",
     "repo": "zalo-for-linux",
-    "rev": "b0ee0896bdab375f47cdd971de86c67ff1a2e89a",
-    "narHash": "sha256-+CCbsPULGOzTyXvA7nhOaWM/hPxLPEWRRz9/KVef9Rs=",
-    "lastModified": 1796041592,
+    "rev": "2ca4c12c7154ae31098d49834df51cd540b29016",
+    "narHash": "sha256-/kPgxC1tP34jjXfqOPIcVb84xQIPU1L2rO6qAywjqmA=",
+    "lastModified": 1796101074,
     "public": true
   }
 }
