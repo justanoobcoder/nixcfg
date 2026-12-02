@@ -60,6 +60,7 @@
 
         # others
         inputs.self.packages.${system}.disk-hogs
+        inputs.jnix.packages.${system}.rustidian
         inputs.jnix.packages.${system}.mailcraft
         inputs.antigravity-nix.packages.${system}.google-antigravity-ide
         inputs.fcitx5-jot.packages.${system}.jot-settings
