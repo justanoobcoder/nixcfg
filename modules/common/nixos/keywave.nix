@@ -11,13 +11,14 @@
       services.keywave = {
         enable = true;
         user = config.nixcfg.primaryUser;
-        # Keys and clicks come through keyd's virtual devices (swap-capslk-esc.nix).
+        # Keys come through keyd's virtual keyboard (swap-capslk-esc.nix). keyd's `[ids] *` only
+        # grabs keyboards, so clicks come straight from the mouse, never through its virtual pointer.
         configFile = pkgs.writeText "keywave.conf" ''
           volume = 1.0
           keyboard_volume = 1.0
           mouse_volume = 0.2
           keyboard_device = keyd virtual keyboard
-          mouse_device = keyd virtual pointer
+          mouse_device = Compx 2.4G Receiver Mouse
         '';
       };
     };
