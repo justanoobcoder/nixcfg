@@ -9,7 +9,7 @@
       inherit (pkgs.stdenv.hostPlatform) system;
     in
     {
-      # Ladybird 2026.48.2 from https://github.com/NixOS/nixpkgs/pull/584562, prebuilt by the PR
+      # Ladybird 2026.49.0 from https://github.com/NixOS/nixpkgs/pull/584562, prebuilt by the PR
       # author's nixpkgs-review-gha run. The nixpkgs-ladybird pin is that run's merge commit, so
       # the output hash matches their cache. Drop the pin, this cache and its key once the PR
       # reaches nixos-unstable.
