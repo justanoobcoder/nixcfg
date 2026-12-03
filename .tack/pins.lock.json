@@ -1,6 +1,7 @@
 {
   "$declared": {
     "antigravity-nix": "github:jacopone/antigravity-nix",
+    "ditto": "git+file:///home/hiepnh/Projects/ditto",
     "fcitx5-jot": "git+ssh://git@github.com/justanoobcoder/fcitx5-jot?ref=cachix",
     "fcitx5-lotus": "github:LotusInputMethod/fcitx5-lotus",
     "flake-parts": "github:hercules-ci/flake-parts",
@@ -30,6 +31,14 @@
     "narHash": "sha256-etpipxVzj6ha8GEJWZgAf34ilfNRlz6XwL0JqZI8rns=",
     "lastModified": 1795778859,
     "public": true
+  },
+  "ditto": {
+    "type": "git",
+    "url": "file:///home/hiepnh/Projects/ditto",
+    "ref": "HEAD",
+    "rev": "4d95115f37d66ce29fabc09e9b3bc64ee0764486",
+    "narHash": "sha256-vwGBja2gjMLq4VmqW0DuftVFn51iFIsknF3FoUcW9ek=",
+    "lastModified": 1796300268
   },
   "fcitx5-jot": {
     "type": "git",

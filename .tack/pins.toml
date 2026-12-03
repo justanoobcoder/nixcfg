@@ -63,9 +63,13 @@ url = "github:jacopone/antigravity-nix"
 [inputs.antigravity-nix.follows]
 nixpkgs = "nixpkgs"
 
-# Private repos (fcitx5-jot, keywave, unda, jon) are fetched over SSH. The cachix branch only
+# Private repos (ditto, fcitx5-jot, keywave, unda, jon) are fetched over SSH. The cachix branch only
 # points at commits whose builds are in justanoobcoder.cachix.org. To build a local checkout,
 # set the url to git+file:///home/hiepnh/Projects/<repo> and run `tack update <name>`.
+# ditto has no cachix branch yet: it builds from the local checkout.
+[inputs.ditto]
+url = "git+file:///home/hiepnh/Projects/ditto"
+
 [inputs.fcitx5-jot]
 url = "git+ssh://git@github.com/justanoobcoder/fcitx5-jot?ref=cachix"
 

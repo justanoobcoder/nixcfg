@@ -55,7 +55,6 @@
         ripgrep
         starship
         yazi
-        zellij
         zoxide
 
         # others
@@ -63,6 +62,7 @@
         inputs.jnix.packages.${system}.rustidian
         inputs.jnix.packages.${system}.mailcraft
         inputs.antigravity-nix.packages.${system}.google-antigravity-ide
+        inputs.ditto.packages.${system}.default
         inputs.fcitx5-jot.packages.${system}.jot-settings
         inputs.jotty.packages.${system}.default
         inputs.helium.packages.${system}.default
