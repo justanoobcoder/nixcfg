@@ -156,7 +156,7 @@ url = "github:noctalia-dev/luciole/cachix"
 # Merge commit of NixOS/nixpkgs#584562 that the PR author's CI cached; keep the rev fixed.
 # Remove with the ladybird block in modules/hosts/nixos-pc/features/packages.nix.
 [inputs.nixpkgs-ladybird]
-url = "github:NixOS/nixpkgs?rev=a3476fd388fc49fbfdd6d2a19f43fb361ee318c6"
+url = "github:NixOS/nixpkgs?rev=88e6abaa08d9b56f333fbed62fc0cb8f79cf36b6"
 
 # Third-party packages (mailcraft, fcitx5-areca, clice), built daily into justanoobcoder.cachix.org.
 [inputs.jnix]
