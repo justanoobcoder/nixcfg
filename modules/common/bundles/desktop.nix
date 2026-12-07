@@ -11,6 +11,7 @@
       self.nixosModules.swapCapslkEsc
       self.nixosModules.appimage
       self.nixosModules.udisks2
+      self.nixosModules.pcscd
       self.nixosModules.networkManager
       self.nixosModules.cloudflareWarp
     ];
