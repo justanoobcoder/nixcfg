@@ -111,12 +111,6 @@ url = "git+ssh://git@github.com/justanoobcoder/keywave?ref=cachix"
 [inputs.nix-cachyos-kernel]
 url = "github:xddxdd/nix-cachyos-kernel/release"
 
-[inputs.nix-craftapps]
-url = "github:olafkfreund/nix-craftapps"
-
-[inputs.nix-craftapps.follows]
-nixpkgs = "nixpkgs"
-
 # The system's nixpkgs is jnix's: fcitx5-areca, a plugin loaded into the system's fcitx5, must
 # be built against the same fcitx5, and jnix's packages only hit the cache from its nixpkgs.
 # nixpkgs moves when jnix's daily CI publishes a new cachix commit (`tack update jnix`).
@@ -158,6 +152,7 @@ url = "github:noctalia-dev/luciole/cachix"
 [inputs.nixpkgs-ladybird]
 url = "github:NixOS/nixpkgs?rev=88e6abaa08d9b56f333fbed62fc0cb8f79cf36b6"
 
-# Third-party packages (mailcraft, fcitx5-areca, clice), built daily into justanoobcoder.cachix.org.
+# Third-party packages (mailcraft, fcitx5-areca, clice, rustidian, the ArtCraft apps), built daily
+# into justanoobcoder.cachix.org.
 [inputs.jnix]
 url = "github:justanoobcoder/jnix/cachix"

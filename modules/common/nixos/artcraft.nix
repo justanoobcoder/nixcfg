@@ -1,19 +1,22 @@
-{ inputs, ... }: {
-  flake.nixosModules.artcraft = _: {
-    imports = [
-      inputs.nix-craftapps.nixosModules.default
-    ];
+{ inputs, ... }:
+{
+  flake.nixosModules.artcraft =
+    { pkgs, ... }:
+    {
+      environment.systemPackages = with inputs.jnix.packages.${pkgs.stdenv.hostPlatform.system}; [
+        photocraft
+        vectorcraft
+        pdfcraft
+        wordcraft
+        gridcraft
+        deckcraft
+      ];
 
-    programs.craftapps = {
-      enable = true;
-      apps = {
-        photocraft.enable = true;
-        vectorcraft.enable = true;
-        pdfcraft.enable = true;
-        wordcraft.enable = true;
-        gridcraft.enable = true;
-        deckcraft.enable = true;
-      };
+      # The apps' text tools look for fonts only under /usr/share/fonts, not through fontconfig.
+      fonts.fontDir.enable = true;
+      systemd.tmpfiles.rules = [
+        "d /usr/share 0755 root root -"
+        "L+ /usr/share/fonts - - - - /run/current-system/sw/share/X11/fonts"
+      ];
     };
-  };
 }

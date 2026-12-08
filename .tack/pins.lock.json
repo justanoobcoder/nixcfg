@@ -14,7 +14,6 @@
     "keywave": "git+ssh://git@github.com/justanoobcoder/keywave?ref=cachix",
     "luciole": "github:noctalia-dev/luciole/cachix",
     "nix-cachyos-kernel": "github:xddxdd/nix-cachyos-kernel/release",
-    "nix-craftapps": "github:olafkfreund/nix-craftapps",
     "nixpkgs-ladybird": "github:NixOS/nixpkgs?rev=88e6abaa08d9b56f333fbed62fc0cb8f79cf36b6",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
     "noobvim": "github:justanoobcoder/noobvim/dev",
@@ -79,9 +78,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
-    "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
-    "lastModified": 1796531898,
+    "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
+    "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
+    "lastModified": 1796710576,
     "public": true
   },
   "import-tree": {
@@ -97,9 +96,9 @@
     "type": "github",
     "owner": "justanoobcoder",
     "repo": "jnix",
-    "rev": "e35b3f0f7539201e6e82367bf33c29aeaedded31",
-    "narHash": "sha256-vyTmpW+mF1mJgabYAOvQtIY3wk5GFMNMzhedEv+cZ6Q=",
-    "lastModified": 1796508723,
+    "rev": "9c737879ccc821fbb199bab1ccd9b6086abc0d4f",
+    "narHash": "sha256-DVse+LH2a/LdWzrVNDu1zUjnRzTnLJYjIHPx+0kqitg=",
+    "lastModified": 1796720614,
     "public": true
   },
   "jon": {
@@ -123,35 +122,26 @@
     "type": "git",
     "url": "ssh://git@github.com/justanoobcoder/keywave",
     "ref": "refs/heads/cachix",
-    "rev": "a41073a5650b70e0d7301d666f00a6e767ec6fca",
-    "narHash": "sha256-LoK7zCpN5xjFTSBiy1SupjVtUj0lsF/kBq3xe7xhsuI=",
-    "lastModified": 1796200822
+    "rev": "aa0d6646989786588722138c041c6d17c1ece6ad",
+    "narHash": "sha256-rwCFJnhEW5OwhZoi0mBzYP3xet5EBM3YaghdBCjBXQQ=",
+    "lastModified": 1796603031
   },
   "luciole": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "07b00135b994afc5010757ef77dd487d2078fa31",
-    "narHash": "sha256-JeEnUHPqUaLVmppO3c0//mUNSz5+M0oKi1cgXU/JqWQ=",
-    "lastModified": 1796582325,
+    "rev": "4399c6ca297478292e8ce2de66490bdfb1195f11",
+    "narHash": "sha256-YUAyY402e7BPijIbRventHb/jzKlikEGnNptJ/aCE0U=",
+    "lastModified": 1796698638,
     "public": true
   },
   "nix-cachyos-kernel": {
     "type": "github",
     "owner": "xddxdd",
     "repo": "nix-cachyos-kernel",
-    "rev": "478b9f7d63f69c4db8a502626db02bd6c457cfbc",
-    "narHash": "sha256-CQL+HmYcifw3fJevF5RblzisI2PtHKJ1e7bgZ3/G6Xo=",
-    "lastModified": 1796513996,
-    "public": true
-  },
-  "nix-craftapps": {
-    "type": "github",
-    "owner": "olafkfreund",
-    "repo": "nix-craftapps",
-    "rev": "2ca8afee050b2d9a86b4ff0c81cf973823d5a914",
-    "narHash": "sha256-PvLD5oqsnWZX2CFbwWCfmAyC8QA6lSAqNluZjeUALo4=",
-    "lastModified": 1796361847,
+    "rev": "f1f1afcb06e6b9bb4cbda17dc00450a29f74af2f",
+    "narHash": "sha256-9gLehG6zDSVmPszX+BZCTvOIrLkd9htHNTCQiqBMgPs=",
+    "lastModified": 1796626300,
     "public": true
   },
   "nixpkgs-ladybird": {
@@ -167,9 +157,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "6025fe656ae5252df03e668aa072f4f1b9a13b5c",
-    "narHash": "sha256-bnb2z6BLFjnlg7gnnVTHKgpLlskL84uEVk//5+IFAVk=",
-    "lastModified": 1796582216,
+    "rev": "5c5a024e5423ed9a8d835083e898cf37859228e7",
+    "narHash": "sha256-2GZfxFGpKa/LqCSa1mH16KLfFV7WVsHqAs0Ke/3r+Rk=",
+    "lastModified": 1796690153,
     "public": true
   },
   "noobvim": {
@@ -185,18 +175,18 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "c13fa67a332494eb085c39b284a0766383fd6064",
-    "narHash": "sha256-b4cnnIxID/tmXyRJsAecDzMNky9jHiXsN7rNgAJ8Vg0=",
-    "lastModified": 1796270030,
+    "rev": "ddeb38a19587b5054a16ded40305b8984896ba2b",
+    "narHash": "sha256-iadHF9f6yQJQZpzGoK+1jls+yaGDZ/Ob6rpDVsbbH7c=",
+    "lastModified": 1796673811,
     "public": true
   },
   "umbriel": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "01f0d6c695b22d5bcd76e38d5b273987a6aebea4",
-    "narHash": "sha256-jMOjqHgFEaot1tJ1Yqm4TWboOQRP4DJKsWE4DjUCTto=",
-    "lastModified": 1796600608,
+    "rev": "2b933e2a0261058b45bd7f18da73ed180122065c",
+    "narHash": "sha256-22mAh3IXSzFP8mvTvcK4nnwl9vKZVCQTXjQLj8eQmSk=",
+    "lastModified": 1796704196,
     "public": true
   },
   "unda": {
@@ -211,9 +201,9 @@
     "type": "github",
     "owner": "VN-Linux-Family",
     "repo": "zalo-for-linux",
-    "rev": "a9c8099d9c111addcb35f769c0b762a621c2963b",
-    "narHash": "sha256-Zvn5hZJd1rbsSZTi0lNsqkMCXKB+wV+7HEX1zDljTu8=",
-    "lastModified": 1796578988,
+    "rev": "3d004a76068c1dfc3aeee0b652383409d87ab3ac",
+    "narHash": "sha256-DUgQ8Dajd83sVmRQLGiuxiBwOo3RPf9Lzn8MI3E8sdY=",
+    "lastModified": 1796649216,
     "public": true
   }
 }
