@@ -7,9 +7,25 @@
     { pkgs, ... }:
     let
       inherit (pkgs.stdenv.hostPlatform) system;
+      ladybirdPkgs = inputs.nixpkgs-ladybird.legacyPackages.${system};
+      # Bump past the PR's 2026.49.2 ahead of the PR itself. Built locally: the PR author's
+      # cache has no build of this version. Drop the override once the PR catches up.
+      ladybird = ladybirdPkgs.ladybird.overrideAttrs (
+        finalAttrs: prev: {
+          version = "2026.50.0";
+          src = prev.src.override {
+            tag = finalAttrs.version;
+            hash = "sha256-hgpE1qyHSB71Ll+KPley+KXpPQg99edDbmhRIpfgCkU=";
+          };
+          cargoDeps = ladybirdPkgs.rustPlatform.fetchCargoVendor {
+            inherit (finalAttrs) pname version src;
+            hash = "sha256-htUEGrjHnloygPL6neIQCmkKI9zUEps+2BmR8Ti5qJU=";
+          };
+        }
+      );
     in
     {
-      # Ladybird 2026.49.2 from https://github.com/NixOS/nixpkgs/pull/584562, prebuilt by the PR
+      # Ladybird from https://github.com/NixOS/nixpkgs/pull/584562, prebuilt by the PR
       # author's nixpkgs-review-gha run. The nixpkgs-ladybird pin is that run's merge commit, so
       # the output hash matches their cache. Drop the pin, this cache and its key once the PR
       # reaches nixos-unstable.
@@ -67,7 +83,7 @@
         inputs.jotty.packages.${system}.default
         inputs.helium.packages.${system}.default
         inputs.keywave.packages.${system}.default
-        inputs.nixpkgs-ladybird.legacyPackages.${system}.ladybird
+        ladybird
         inputs.luciole.packages.${system}.default
         inputs.noobvim.packages.${system}.default
       ];
