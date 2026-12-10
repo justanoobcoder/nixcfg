@@ -26,18 +26,18 @@
     "type": "github",
     "owner": "jacopone",
     "repo": "antigravity-nix",
-    "rev": "6e1ea646aeb410cdc181403fa63a37ac5e338e4f",
-    "narHash": "sha256-etpipxVzj6ha8GEJWZgAf34ilfNRlz6XwL0JqZI8rns=",
-    "lastModified": 1795778859,
+    "rev": "866f442c195bb38b85c535864b737710f01bafaf",
+    "narHash": "sha256-AuqY5qRpomzUNLrAUz8MMGUu/anIqfmuNAblpA8VOFc=",
+    "lastModified": 1796824043,
     "public": true
   },
   "ditto": {
     "type": "git",
     "url": "file:///home/hiepnh/Projects/ditto",
     "ref": "HEAD",
-    "rev": "7162845181ecfe862bf2232616cea046cd57adf3",
-    "narHash": "sha256-EuzzTBO9OoDewihQD48bAnvjBbZdhf/gmtp4Xfoqm1I=",
-    "lastModified": 1796523494
+    "rev": "1b33b1af95786f9fce5d83056f42bdf6f725fb67",
+    "narHash": "sha256-ZuWvYq2CU3gaLbXRF0sEHWbVmudzISLKViQ6zqaQTus=",
+    "lastModified": 1796821330
   },
   "fcitx5-jot": {
     "type": "git",
@@ -78,9 +78,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
-    "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
-    "lastModified": 1796710576,
+    "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+    "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+    "lastModified": 1796790674,
     "public": true
   },
   "import-tree": {
@@ -96,9 +96,9 @@
     "type": "github",
     "owner": "justanoobcoder",
     "repo": "jnix",
-    "rev": "412c5724b0ed7f86d6077898accb89fe8386a1ae",
-    "narHash": "sha256-Fd4jr+nf7YWw3pCY3ZOEuRC4CCaOs9CvOitkGJXQqrk=",
-    "lastModified": 1796777000,
+    "rev": "7811af9ad20a8a19e5f79d797e8bbb6704b3d70f",
+    "narHash": "sha256-omibjSCKvAvOGn98QE6aTF4sXRChO6hLJEWXUUINQmU=",
+    "lastModified": 1796864950,
     "public": true
   },
   "jon": {
@@ -113,9 +113,9 @@
     "type": "github",
     "owner": "justanoobcoder",
     "repo": "jotty",
-    "rev": "04851adf2a9fc57f7cd4041c35b1c3c685fafaab",
-    "narHash": "sha256-bK1X2k7mPIta3a6Y+1W8Oc/cG8Zek382b2cjIGBmIEM=",
-    "lastModified": 1796188846,
+    "rev": "d35345fed228e3738353d645749171836f47d315",
+    "narHash": "sha256-pCLjIodanr/KRxzMmycnZvHnpXwtE6jUOEiHVkz8KPM=",
+    "lastModified": 1796821325,
     "public": true
   },
   "keywave": {
@@ -130,9 +130,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "ff27a2d0248b1b474791384b8a2d045b66bad8ac",
-    "narHash": "sha256-z1tm5VGjyannVtNf/gEKgBQoAMqrMm4m5qlHd2heBoo=",
-    "lastModified": 1796763304,
+    "rev": "fec4265c3a3fc55834972b47eed1b527b6afa2c6",
+    "narHash": "sha256-ehNYRZqG7XBcY6NTmN1AdG5LUVPoSDoxHGA+g2bhdbk=",
+    "lastModified": 1796855524,
     "public": true
   },
   "nix-cachyos-kernel": {
@@ -157,9 +157,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "6465dad5b0eaf93e0c3f7150446a0994469ecdb8",
-    "narHash": "sha256-dQ75iyKGt+UJWJ3raTljJP9Kj4PAt8gslrGn2DnjuoQ=",
-    "lastModified": 1796763623,
+    "rev": "3de8094d7c4f661f37e621e64280766887f91d39",
+    "narHash": "sha256-RBthKsVMFYaEIMI8bhb+If8xn/yqwkOYuZlzLiy2Dxw=",
+    "lastModified": 1796861576,
     "public": true
   },
   "noobvim": {
@@ -175,18 +175,18 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "ddeb38a19587b5054a16ded40305b8984896ba2b",
-    "narHash": "sha256-iadHF9f6yQJQZpzGoK+1jls+yaGDZ/Ob6rpDVsbbH7c=",
-    "lastModified": 1796673811,
+    "rev": "9402a3b42d9638ab71c08a074e4755730ecb7a61",
+    "narHash": "sha256-dxoyn56hF0karF5GHImcaacMRMTEgOBUMczB423ih1U=",
+    "lastModified": 1796864130,
     "public": true
   },
   "umbriel": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "ef195066241919ad1e08cc98d32799a47c283073",
-    "narHash": "sha256-F+wtw6r23QlBL3h8a0W+K9uoDkAputa17uW8Zh1Ne9I=",
-    "lastModified": 1796774519,
+    "rev": "c7f44f554f86382acef1f3e481ee2fba177283e9",
+    "narHash": "sha256-dfccHaXzYkp2tgSUUih1jNSVT2VGHAzeLS6qeZP/Iic=",
+    "lastModified": 1796863741,
     "public": true
   },
   "unda": {
