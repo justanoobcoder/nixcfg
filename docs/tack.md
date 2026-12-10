@@ -10,8 +10,7 @@ The flake inputs are pinned with [tack](https://github.com/manic-systems/tack), 
 | `default.nix` | the resolver `flake.nix` imports. Plain Nix, so building needs no `tack` |
 | `.gitignore` | ignores the per-machine `patched*` links tack makes for pins with patches |
 
-`tack` itself is installed by `modules/common/nixos/tack.nix` from its own pin, because nixpkgs ships
-tack 1.0.1, which can't read the 2.0 lock.
+`tack` itself comes from nixpkgs, enabled in `modules/common/nixos/tack.nix`.
 
 ## GitHub token
 

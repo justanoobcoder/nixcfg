@@ -138,12 +138,6 @@ url = "github:VN-Linux-Family/zalo-for-linux"
 [inputs.zalo-for-linux.follows]
 nixpkgs = "nixpkgs"
 
-[inputs.tack]
-url = "github:manic-systems/tack"
-
-[inputs.tack.follows]
-nixpkgs = "nixpkgs"
-
 [inputs.luciole]
 url = "github:noctalia-dev/luciole/cachix"
 

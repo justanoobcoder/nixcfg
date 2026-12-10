@@ -17,7 +17,6 @@
     "nixpkgs-ladybird": "github:NixOS/nixpkgs?rev=88e6abaa08d9b56f333fbed62fc0cb8f79cf36b6",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
     "noobvim": "github:justanoobcoder/noobvim/dev",
-    "tack": "github:manic-systems/tack",
     "umbriel": "github:noctalia-dev/umbriel/cachix",
     "unda": "git+file:///home/hiepnh/Projects/unda",
     "zalo-for-linux": "github:VN-Linux-Family/zalo-for-linux"
@@ -169,15 +168,6 @@
     "rev": "0a50e9063d3a8a78b9e86d7a477db2c17d8fa16a",
     "narHash": "sha256-CsAsjgCbne8357hRTkpQymIhv2M2KCbp6DbFJ2Vu6Vk=",
     "lastModified": 1794896109,
-    "public": true
-  },
-  "tack": {
-    "type": "github",
-    "owner": "manic-systems",
-    "repo": "tack",
-    "rev": "9402a3b42d9638ab71c08a074e4755730ecb7a61",
-    "narHash": "sha256-dxoyn56hF0karF5GHImcaacMRMTEgOBUMczB423ih1U=",
-    "lastModified": 1796864130,
     "public": true
   },
   "umbriel": {
