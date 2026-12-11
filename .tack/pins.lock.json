@@ -95,9 +95,9 @@
     "type": "github",
     "owner": "justanoobcoder",
     "repo": "jnix",
-    "rev": "b11418d52eb4aaf40662be9c1c2d8dfd3df8ba79",
-    "narHash": "sha256-R5eiCWberL3x0ENMnZXPpQeHf0rdl2Pi/jTyEvNQOFc=",
-    "lastModified": 1796870902,
+    "rev": "321402aaa90beea66771f3245b5a397d464ff432",
+    "narHash": "sha256-9+pukfQEMnUOfAqXDvdsiZMK/GwrU7D9QsS/qhT+HAE=",
+    "lastModified": 1796953876,
     "public": true
   },
   "jon": {
@@ -138,9 +138,9 @@
     "type": "github",
     "owner": "xddxdd",
     "repo": "nix-cachyos-kernel",
-    "rev": "b1a0c978e67b5f91f017e675e1c3a95745c439a0",
-    "narHash": "sha256-jJp58foFiXcN1+u5uNfvxn5+GL/gi9+PvAY7rDlqvHI=",
-    "lastModified": 1796785475,
+    "rev": "8f75e02b229d6989da52defc3906ff184a4d86cb",
+    "narHash": "sha256-JfFKAuh2HHpODI8FXany/+Gz+SHrrCNvFiWJAO6LV2o=",
+    "lastModified": 1796887118,
     "public": true
   },
   "nixpkgs-ladybird": {
@@ -174,9 +174,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "c7f44f554f86382acef1f3e481ee2fba177283e9",
-    "narHash": "sha256-dfccHaXzYkp2tgSUUih1jNSVT2VGHAzeLS6qeZP/Iic=",
-    "lastModified": 1796863741,
+    "rev": "211c436f25cc64b1fd2201e0e9c1118e39f9bb21",
+    "narHash": "sha256-KIeknsH8taZed8m4O81irX5VWyijjIq8Lc26Gv1dQR0=",
+    "lastModified": 1796873529,
     "public": true
   },
   "unda": {
