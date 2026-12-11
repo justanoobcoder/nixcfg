@@ -77,6 +77,7 @@
         inputs.self.packages.${system}.disk-hogs
         inputs.jnix.packages.${system}.rustidian
         inputs.jnix.packages.${system}.mailcraft
+        zalux # from the overlay
         inputs.antigravity-nix.packages.${system}.google-antigravity-ide
         inputs.ditto.packages.${system}.default
         inputs.fcitx5-jot.packages.${system}.jot-settings
